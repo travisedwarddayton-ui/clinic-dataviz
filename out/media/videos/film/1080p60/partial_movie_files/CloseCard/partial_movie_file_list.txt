@@ -1,0 +1,5 @@
+# This file is used internally by FFMPEG.
+file 'file:/mnt/projects/dev/clinic-dataviz/out/media/videos/film/1080p60/partial_movie_files/CloseCard/1720755333_1915125958_223132457.mp4'
+file 'file:/mnt/projects/dev/clinic-dataviz/out/media/videos/film/1080p60/partial_movie_files/CloseCard/856470265_588157427_1925398647.mp4'
+file 'file:/mnt/projects/dev/clinic-dataviz/out/media/videos/film/1080p60/partial_movie_files/CloseCard/856470265_3590246962_1790303507.mp4'
+file 'file:/mnt/projects/dev/clinic-dataviz/out/media/videos/film/1080p60/partial_movie_files/CloseCard/856470265_1468336287_430543203.mp4'

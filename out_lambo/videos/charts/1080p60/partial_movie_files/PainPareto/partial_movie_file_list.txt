@@ -1,0 +1,10 @@
+# This file is used internally by FFMPEG.
+file 'file:/mnt/projects/dev/clinic-dataviz/out_lambo/videos/charts/1080p60/partial_movie_files/PainPareto/1720755333_1723951371_223132457.mp4'
+file 'file:/mnt/projects/dev/clinic-dataviz/out_lambo/videos/charts/1080p60/partial_movie_files/PainPareto/856470265_3682696068_2045849619.mp4'
+file 'file:/mnt/projects/dev/clinic-dataviz/out_lambo/videos/charts/1080p60/partial_movie_files/PainPareto/856470265_1711815122_1312043189.mp4'
+file 'file:/mnt/projects/dev/clinic-dataviz/out_lambo/videos/charts/1080p60/partial_movie_files/PainPareto/856470265_3130439652_3188758817.mp4'
+file 'file:/mnt/projects/dev/clinic-dataviz/out_lambo/videos/charts/1080p60/partial_movie_files/PainPareto/856470265_2514011427_2825966821.mp4'
+file 'file:/mnt/projects/dev/clinic-dataviz/out_lambo/videos/charts/1080p60/partial_movie_files/PainPareto/856470265_3671162634_4290622238.mp4'
+file 'file:/mnt/projects/dev/clinic-dataviz/out_lambo/videos/charts/1080p60/partial_movie_files/PainPareto/856470265_3814164983_4064358286.mp4'
+file 'file:/mnt/projects/dev/clinic-dataviz/out_lambo/videos/charts/1080p60/partial_movie_files/PainPareto/856470265_3061658643_1716994720.mp4'
+file 'file:/mnt/projects/dev/clinic-dataviz/out_lambo/videos/charts/1080p60/partial_movie_files/PainPareto/856470265_3901976379_1668278447.mp4'

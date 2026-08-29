@@ -1,0 +1,8 @@
+# This file is used internally by FFMPEG.
+file 'file:/mnt/projects/dev/clinic-dataviz/out/media/videos/film/1080p60/partial_movie_files/PlatformArchitecture/1720755333_1546529299_223132457.mp4'
+file 'file:/mnt/projects/dev/clinic-dataviz/out/media/videos/film/1080p60/partial_movie_files/PlatformArchitecture/856470265_1815161811_3402492588.mp4'
+file 'file:/mnt/projects/dev/clinic-dataviz/out/media/videos/film/1080p60/partial_movie_files/PlatformArchitecture/856470265_2072751134_3807998754.mp4'
+file 'file:/mnt/projects/dev/clinic-dataviz/out/media/videos/film/1080p60/partial_movie_files/PlatformArchitecture/856470265_3266295409_2563094254.mp4'
+file 'file:/mnt/projects/dev/clinic-dataviz/out/media/videos/film/1080p60/partial_movie_files/PlatformArchitecture/856470265_3277254630_2733084171.mp4'
+file 'file:/mnt/projects/dev/clinic-dataviz/out/media/videos/film/1080p60/partial_movie_files/PlatformArchitecture/856470265_1842175357_1427082260.mp4'
+file 'file:/mnt/projects/dev/clinic-dataviz/out/media/videos/film/1080p60/partial_movie_files/PlatformArchitecture/856470265_3612320695_757008119.mp4'
